@@ -1,3 +1,0 @@
-Event Name: bgcolor
-Value1: dad,FF0000,show
-Value2: 0

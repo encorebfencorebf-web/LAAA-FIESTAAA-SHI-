@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<TextureAtlas imagePath="pressEnter.png">
-	<!-- Created using the Spritesheet and XML generator -->
-	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
-	<SubTexture name="press to start образец0000" x="0" y="0" width="437" height="39" frameX="-89" frameY="-20" frameWidth="530" frameHeight="72"/>
-</TextureAtlas>

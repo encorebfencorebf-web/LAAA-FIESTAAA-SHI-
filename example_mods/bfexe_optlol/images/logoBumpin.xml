@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<TextureAtlas imagePath="Titlenewh.png">
-	<!-- Created using the Spritesheet and XML generator -->
-	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
-	<SubTexture name="logo bumpin0000" x="0" y="0" width="1284" height="724" frameX="-133" frameY="-81" frameWidth="2104" frameHeight="1556"/>
-	<SubTexture name="logo bumpin0001" x="1284" y="724" width="1284" height="724" frameX="-133" frameY="-81" frameWidth="2104" frameHeight="1556"/>
-	<SubTexture name="logo bumpin0002" x="1284" y="0" width="1284" height="724" frameX="-133" frameY="-81" frameWidth="2104" frameHeight="1556"/>
-	<SubTexture name="logo bumpin0003" x="0" y="724" width="1284" height="724" frameX="-133" frameY="-81" frameWidth="2104" frameHeight="1556"/>
-</TextureAtlas>

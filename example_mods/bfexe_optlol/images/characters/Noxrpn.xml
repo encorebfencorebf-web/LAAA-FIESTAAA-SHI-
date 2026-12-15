@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<TextureAtlas imagePath="Noxrpn.png">
-	
-	
-	<SubTexture name="A0000" x="394.376313" y="0" width="129.623687" height="193.560091" frameX="-120.615091" frameY="-56.870748" frameWidth="360.34384" frameHeight="359.183673" />
-	<SubTexture name="A0001" x="263.251194" y="0" width="131.125119" height="212.018141" frameX="-113.608405" frameY="-63.854875" frameWidth="360.34384" frameHeight="359.183673" />
-	<SubTexture name="A0002" x="0" y="0" width="132.126074" height="220" frameX="-111.606495" frameY="-62.358277" frameWidth="360.34384" frameHeight="359.183673" />
-	<SubTexture name="A0003" x="132.126074" y="0" width="131.125119" height="214.013605" frameX="-117.111748" frameY="-59.863946" frameWidth="360.34384" frameHeight="359.183673" />
-</TextureAtlas>

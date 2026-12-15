@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<TextureAtlas imagePath="Entertitle.png">
-	<!-- Created using the Spritesheet and XML generator -->
-	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
-	<SubTexture name="ENTER FREEZE0000" x="0" y="0" width="212" height="59" frameX="-16" frameY="-13" frameWidth="1019" frameHeight="91"/>
-	<SubTexture name="ENTER IDLE0000" x="0" y="0" width="212" height="59" frameX="-16" frameY="-13" frameWidth="1019" frameHeight="91"/>
-	<SubTexture name="ENTER PRESSED0000" x="0" y="0" width="212" height="59" frameX="-16" frameY="-13" frameWidth="1019" frameHeight="91"/>
-</TextureAtlas>
