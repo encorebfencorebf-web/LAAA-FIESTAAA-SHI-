@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Optionsh.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="options idle0000" x="357" y="143" width="148" height="142" frameX="-27" frameY="-23" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options idle0001" x="357" y="143" width="148" height="142" frameX="-27" frameY="-23" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options idle0002" x="357" y="143" width="148" height="142" frameX="-27" frameY="-23" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options idle0003" x="357" y="143" width="148" height="142" frameX="-27" frameY="-23" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options idle0004" x="357" y="143" width="148" height="142" frameX="-27" frameY="-23" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options idle0005" x="179" y="172" width="148" height="145" frameX="-27" frameY="-21" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options idle0006" x="357" y="0" width="149" height="143" frameX="-26" frameY="-22" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0000" x="179" y="0" width="178" height="172" frameX="-12" frameY="-9" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0001" x="179" y="0" width="178" height="172" frameX="-12" frameY="-9" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0002" x="179" y="0" width="178" height="172" frameX="-12" frameY="-9" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0003" x="179" y="0" width="178" height="172" frameX="-12" frameY="-9" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0004" x="179" y="0" width="178" height="172" frameX="-12" frameY="-9" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0005" x="0" y="172" width="177" height="173" frameX="-12" frameY="-8" frameWidth="190" frameHeight="192"/>
+	<SubTexture name="options selected0006" x="0" y="0" width="179" height="172" frameX="-11" frameY="-8" frameWidth="190" frameHeight="192"/>
+</TextureAtlas>

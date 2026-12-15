@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Smicrid.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Idle0000" x="1284" y="0" width="1284" height="485" frameX="2" frameY="-237" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Idle0001" x="1284" y="970" width="1284" height="433" frameX="2" frameY="-289" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Idle0002" x="0" y="970" width="1284" height="460" frameX="2" frameY="-262" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Idle0003" x="1284" y="485" width="1284" height="475" frameX="2" frameY="-247" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Idle0004" x="0" y="0" width="1284" height="485" frameX="2" frameY="-237" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Idle0005" x="0" y="485" width="1284" height="485" frameX="2" frameY="-237" frameWidth="1280" frameHeight="720"/>
+</TextureAtlas>

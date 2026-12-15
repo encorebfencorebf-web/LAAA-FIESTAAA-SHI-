@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-84,
+				-48
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-84,
+				-48
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "Down",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-84,
+				-48
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-84,
+				-48
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-84,
+				-48
+			],
+			"anim": "idle",
+			"fps": 5,
+			"name": "Idle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Drhsneweye",
+	"position": [
+		-330,
+		49.91
+	],
+	"healthicon": "h",
+	"flip_x": false,
+	"healthbar_colors": [
+		43,
+		39,
+		106
+	],
+	"camera_position": [
+		-830,
+		-249.91
+	],
+	"sing_duration": 4,
+	"scale": 1.599725,
+	"_editor_isPlayer": true
+}

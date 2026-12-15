@@ -1,0 +1,28 @@
+name: Android
+
+on: workflow_dispatch
+
+# permissions: write-all
+
+jobs:
+  Build:
+    name: ${{ matrix.name }}
+    strategy:
+      matrix:
+        include:
+          # Satu build: arm32 + arm64 jadi 1 APK.
+          # Arsitektur ditentukan <architecture> di Project.xml,
+          # jadi TIDAK ada -ONLY_ARM64 / -ONLY_ARMV7 di buildArgs.
+          - name: Android Universal
+            os: ubuntu-latest
+            buildArgs: "android"
+            artifactName: Android Universal
+            artifactPath: "export/release/android/bin/app/build/outputs/apk/release/*.apk"
+
+    uses: ./.github/workflows/build.yml
+    with:
+      name: ${{ matrix.name }}
+      os: ${{ matrix.os }}
+      buildArgs: ${{ matrix.buildArgs }}
+      artifactName: ${{ matrix.artifactName }}
+      artifactPath: ${{ matrix.artifactPath }}

@@ -1,0 +1,45 @@
+{
+	"storyName": "Chapter 5",
+	"difficulties": "hard,hard_no_mechanic",
+	"hideFreeplay": false,
+	"weekBackground": "c5",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"playtime",
+			"hugy",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"demise",
+			"h",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"powerdown",
+			"rakyat_biasa",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "huggy"
+}

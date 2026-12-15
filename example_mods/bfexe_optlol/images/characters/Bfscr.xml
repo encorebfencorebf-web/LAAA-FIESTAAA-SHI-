@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bfscr.png">
+	
+	
+	<SubTexture name="Idle0000" x="0" y="445" width="230.123457" height="199" frameX="-233.125067" frameY="-75.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0001" x="237.627483" y="232.5" width="233.625335" height="207" frameX="-229.12292" frameY="-62" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0002" x="488.762211" y="0" width="226.12131" height="210.5" frameX="-235.126141" frameY="-64.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0003" x="488.762211" y="210.5" width="219.117552" height="202.5" frameX="-238.628019" frameY="-82.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0004" x="714.883521" y="0" width="217.116479" height="203.5" frameX="-237.627483" frameY="-86.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0005" x="230.123457" y="445" width="231.123994" height="179.5" frameX="-236.126677" frameY="-75.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0006" x="461.24745" y="445" width="227.622115" height="179.5" frameX="-233.125067" frameY="-69" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0007" x="0" y="644" width="229.623188" height="177" frameX="-234.625872" frameY="-75.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0008" x="488.762211" y="210.5" width="219.117552" height="202.5" frameX="-238.628019" frameY="-82.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Idle0009" x="714.883521" y="0" width="217.116479" height="203.5" frameX="-237.627483" frameY="-86.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Up0000" x="0" y="0" width="248.133119" height="232.5" frameX="-221.618894" frameY="-39" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Up0001" x="248.133119" y="0" width="240.629093" height="223.5" frameX="-231.123994" frameY="-49.5" frameWidth="640.343532" frameHeight="360" />
+	<SubTexture name="Up0002" x="0" y="232.5" width="237.627483" height="212.5" frameX="-232.12453" frameY="-57" frameWidth="640.343532" frameHeight="360" />
+</TextureAtlas>

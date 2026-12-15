@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bfmll.png">
+	
+	
+	<SubTexture name="A0000" x="0" y="412.699179" width="795" height="202.597779" frameX="-21.5" frameY="-177.085466" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="A0001" x="0" y="208.600676" width="790" height="204.098503" frameX="-29.5" frameY="-175.584742" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="A0002" x="779.5" y="0" width="786.5" height="205.599227" frameX="-34" frameY="-174.084017" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="A0003" x="0" y="0" width="779.5" height="208.600676" frameX="-36" frameY="-171.082569" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="A0004" x="0" y="615.296958" width="736" height="213.60309" frameX="-38.5" frameY="-160.577499" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="A0005" x="736" y="615.296958" width="658.5" height="209.100917" frameX="-40.5" frameY="-150.072429" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="A0006" x="0" y="828.900048" width="529" height="207.099952" frameX="-44" frameY="-129.062289" frameWidth="960" frameHeight="540.260744" />
+	<SubTexture name="Idle0000" x="779.5" y="205.599227" width="2" height="2.000966" frameX="0" frameY="0" frameWidth="960" frameHeight="540.260744" />
+</TextureAtlas>

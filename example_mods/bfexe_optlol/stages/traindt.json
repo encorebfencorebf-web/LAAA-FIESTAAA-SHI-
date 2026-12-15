@@ -1,0 +1,40 @@
+{
+	"camera_boyfriend": [
+		-225,
+		-100
+	],
+	"boyfriend": [
+		2025,
+		450
+	],
+	"girlfriend": [
+		2250,
+		300
+	],
+	"objects": [
+		{
+			"type": "dad"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"defaultZoom": 0.5,
+	"camera_girlfriend": [
+		-1150,
+		-100
+	],
+	"opponent": [
+		899,
+		380
+	],
+	"camera_speed": 1,
+	"directory": "",
+	"camera_opponent": [
+		150,
+		-150
+	]
+}

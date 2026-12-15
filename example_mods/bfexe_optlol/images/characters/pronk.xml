@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Prototype nk.png">
+	
+	
+	<SubTexture name="A0000" x="0" y="0" width="473.625697" height="469.5" frameX="-208.555349" frameY="-66" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0001" x="942.250066" y="0" width="468.62437" height="467.5" frameX="-208.555349" frameY="-68" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0002" x="0" y="469.5" width="468.62437" height="470.5" frameX="-208.555349" frameY="-65" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0003" x="473.625697" y="0" width="468.62437" height="469" frameX="-208.555349" frameY="-66.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0004" x="473.625697" y="469" width="468.62437" height="469" frameX="-208.555349" frameY="-66.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0005" x="942.250066" y="467.5" width="466.623839" height="446.5" frameX="-208.555349" frameY="-89" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0006" x="1410.874436" y="0" width="473.125564" height="439.5" frameX="-200.553225" frameY="-96" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0007" x="473.125564" y="940" width="473.125564" height="449" frameX="-200.553225" frameY="-86.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0008" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0009" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0010" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0011" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0012" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0013" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+	<SubTexture name="A0014" x="0" y="940" width="473.125564" height="454" frameX="-200.553225" frameY="-81.5" frameWidth="960.254845" frameHeight="540" />
+</TextureAtlas>

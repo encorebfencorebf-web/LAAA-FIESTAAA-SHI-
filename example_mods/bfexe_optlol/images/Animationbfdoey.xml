@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Animationbfdoey.png">
+	
+	
+	<SubTexture name="A0000" x="768" y="1509.163133" width="855" height="324.427583" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0001" x="1700" y="697.844231" width="859.5" height="345.422897" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0002" x="1700" y="0" width="899" height="345.922785" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0003" x="0" y="816.317786" width="948" height="346.422674" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0004" x="0" y="418.406606" width="948" height="397.911181" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0005" x="0" y="0" width="948" height="418.406606" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0006" x="0" y="1162.74046" width="908" height="346.422674" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0007" x="1700" y="345.922785" width="855" height="351.921446" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0008" x="1700" y="1043.267128" width="782" height="374.916313" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0009" x="0" y="1509.163133" width="768" height="364.918545" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0010" x="755" y="1874.081678" width="762" height="362.419103" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0011" x="0" y="1874.081678" width="755" height="365.918322" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0012" x="2599" y="366.41821" width="752" height="366.41821" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0013" x="2599" y="366.41821" width="752" height="366.41821" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0014" x="2599" y="366.41821" width="752" height="366.41821" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0015" x="948" y="0" width="752" height="448.399911" frameX="1" frameY="-13.996876" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0016" x="948" y="448.399911" width="752" height="367.917875" frameX="1" frameY="-94.478911" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0017" x="2599" y="732.83642" width="752" height="366.41821" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="A0018" x="2599" y="0" width="752" height="366.41821" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+	<SubTexture name="B0000" x="768" y="1509.163133" width="855" height="324.427583" frameX="1" frameY="-95.978576" frameWidth="960" frameHeight="539.879491" />
+</TextureAtlas>

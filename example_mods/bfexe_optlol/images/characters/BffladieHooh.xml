@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="BffladieHooh.png">
+	
+	
+	<SubTexture name="Idle0000" x="818" y="997" width="203.5" height="143.5" frameX="-51" frameY="-111.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Idle0001" x="863.5" y="800.5" width="203" height="145.5" frameX="-53" frameY="-109.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Idle0002" x="618" y="997" width="200" height="147" frameX="-56" frameY="-108" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Idle0003" x="416" y="997" width="202" height="149.5" frameX="-55" frameY="-105.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Idle0004" x="213.5" y="997" width="202.5" height="149.5" frameX="-55.5" frameY="-105.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Left0000" x="1285" y="0" width="180" height="151" frameX="-65.5" frameY="-104" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Left0001" x="1086" y="836" width="185.5" height="150.5" frameX="-59" frameY="-104.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Down0000" x="1285" y="291.5" width="176" height="140" frameX="-83" frameY="-118" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Down0001" x="1285" y="151" width="178" height="140.5" frameX="-77.5" frameY="-117.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Up0000" x="1086" y="208.5" width="186" height="164.5" frameX="-67.5" frameY="-90.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Up0001" x="1086" y="373" width="188.5" height="159.5" frameX="-66" frameY="-95.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Right0000" x="1086" y="684.5" width="190" height="151.5" frameX="-79.5" frameY="-103.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Right0001" x="1086" y="532.5" width="191" height="152" frameX="-71.5" frameY="-103" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0000" x="639.5" y="800.5" width="224" height="148.5" frameX="-56" frameY="-109" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0001" x="0" y="997" width="213.5" height="154" frameX="-61" frameY="-103.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0002" x="421.5" y="800.5" width="218" height="153" frameX="-59.5" frameY="-104.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0003" x="421.5" y="800.5" width="218" height="153" frameX="-59.5" frameY="-104.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0004" x="421.5" y="800.5" width="218" height="153" frameX="-59.5" frameY="-104.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0005" x="421.5" y="800.5" width="218" height="153" frameX="-59.5" frameY="-104.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Dodge0006" x="421.5" y="800.5" width="218" height="153" frameX="-59.5" frameY="-104.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0000" x="213.5" y="997" width="202.5" height="149.5" frameX="-55.5" frameY="-105.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0001" x="213.5" y="997" width="202.5" height="149.5" frameX="-55.5" frameY="-105.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0002" x="219" y="800.5" width="202.5" height="187" frameX="-55.5" frameY="-105.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0003" x="806.5" y="0" width="279.5" height="212" frameX="-56.5" frameY="-60" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0004" x="206.5" y="0" width="300" height="231" frameX="-56.5" frameY="-41" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0005" x="0" y="340.5" width="300" height="230" frameX="-56.5" frameY="-42" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0006" x="0" y="570.5" width="300" height="230" frameX="-56.5" frameY="-42" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0007" x="506.5" y="0" width="300" height="230" frameX="-56.5" frameY="-42" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0008" x="300" y="340.5" width="300" height="230" frameX="-56.5" frameY="-42" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0009" x="300" y="340.5" width="300" height="230" frameX="-56.5" frameY="-42" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0010" x="300" y="570.5" width="291" height="216.5" frameX="-56.5" frameY="-55.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0011" x="1086" y="0" width="199" height="208.5" frameX="-47" frameY="-60" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0012" x="0" y="800.5" width="219" height="196.5" frameX="1" frameY="-95" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0013" x="806.5" y="465" width="205" height="223" frameX="-6" frameY="-126" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0014" x="600" y="340.5" width="206.5" height="216" frameX="-5" frameY="-124.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0015" x="600" y="340.5" width="206.5" height="216" frameX="-5" frameY="-124.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0016" x="600" y="340.5" width="206.5" height="216" frameX="-5" frameY="-124.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0017" x="600" y="340.5" width="206.5" height="216" frameX="-5" frameY="-124.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0018" x="0" y="0" width="206.5" height="340.5" frameX="-5" frameY="0" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0019" x="806.5" y="212" width="206.5" height="253" frameX="-5" frameY="-87.5" frameWidth="360" frameHeight="360" />
+	<SubTexture name="Akill0020" x="591" y="570.5" width="206.5" height="216" frameX="-5" frameY="-124.5" frameWidth="360" frameHeight="360" />
+</TextureAtlas>

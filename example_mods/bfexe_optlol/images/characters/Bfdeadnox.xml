@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bfdeadnox.png">
+	
+	
+	<SubTexture name="A0000" x="0" y="724" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0001" x="642" y="724" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0002" x="642" y="1086" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0003" x="1926" y="0" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0004" x="0" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0005" x="1926" y="1086" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0006" x="1284" y="724" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0007" x="0" y="1086" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0008" x="1284" y="724" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0009" x="1284" y="724" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0010" x="1284" y="1086" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0011" x="642" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0012" x="0" y="0" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="A0013" x="642" y="0" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0000" x="1926" y="724" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0001" x="1284" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0002" x="642" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0003" x="1926" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0004" x="1284" y="0" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0005" x="0" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0006" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0007" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0008" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0009" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0010" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0011" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0012" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="B0013" x="1284" y="362" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="C0000" x="1926" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="C0001" x="1926" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="C0002" x="1926" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="C0003" x="1926" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="C0004" x="1926" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+	<SubTexture name="C0005" x="1926" y="1448" width="642" height="362" frameX="1" frameY="1" frameWidth="640" frameHeight="360" />
+</TextureAtlas>

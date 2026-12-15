@@ -1,0 +1,62 @@
+name: Release Android
+
+on: workflow_dispatch
+
+permissions:
+  contents: write
+  discussions: write
+
+env:
+  PROJECT_NAME: PsychEngine
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    strategy:
+      matrix:
+        include:
+          # Satu build: arm32 + arm64 jadi 1 APK (arsitektur dari Project.xml).
+          # Tidak ada -ONLY_ARM64 / -ONLY_ARMV7.
+          - name: Android Universal
+            os: ubuntu-latest
+            buildArgs: "android -final"
+            artifactName: Android Universal
+            artifactPath: "export/release/android/bin/app/build/outputs/apk/release/*.apk"
+
+    uses: ./.github/workflows/build.yml
+    with:
+      name: ${{ matrix.name }}
+      os: ${{ matrix.os }}
+      buildArgs: ${{ matrix.buildArgs }}
+      artifactName: ${{ matrix.artifactName }}
+      artifactPath: ${{ matrix.artifactPath }}
+
+  Releaser:
+    needs: [build]
+    runs-on: ubuntu-latest
+    permissions: write-all
+
+    steps:
+      - name: Download Android Universal Build
+        uses: actions/download-artifact@main
+        with:
+          name: Android Universal
+          path: /home/runner/dl-universal
+
+      - name: Lihat isi download
+        run: ls -R /home/runner/dl-universal
+
+      - name: Move Android Universal File
+        run: |
+          APK=$(find /home/runner/dl-universal -name "*.apk" | head -n 1)
+          if [ -z "$APK" ]; then echo "APK tidak ditemukan"; exit 1; fi
+          echo "APK: $APK"
+          mv "$APK" "/home/runner/${{ env.PROJECT_NAME }}-Android.apk"
+
+      - name: Publish The Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "Template"
+          tag_name: "1.0.4"
+          files: |
+            /home/runner/*.apk

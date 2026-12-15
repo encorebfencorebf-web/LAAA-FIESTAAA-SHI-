@@ -1,0 +1,72 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "hard",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"shinto",
+			"robert",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"pasta_night",
+			"pasta",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"dictator",
+			"giblate",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"77_jester",
+			"pro",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"victory",
+			"victor",
+			[
+				255,
+				255,
+				255
+			]
+		],
+		[
+			"doubletrouble",
+			"harhugboy",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"weekName": "Custom Week",
+	"hiddenUntilUnlocked": false
+}

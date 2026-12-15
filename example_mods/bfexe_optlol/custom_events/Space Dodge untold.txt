@@ -1,0 +1,5 @@
+you have click space if not you die
+
+v1:animation dad
+
+v2:for delay before hit

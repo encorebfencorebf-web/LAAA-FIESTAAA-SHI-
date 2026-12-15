@@ -1,0 +1,67 @@
+
+local SplashDamage = 0
+local InkAlpha = 0.25
+
+function onCreate()
+    for splashs = 1, 4 do
+        precacheImage('Damage0'..splashs)
+    end
+end
+
+function addInk()
+    SplashDamage = SplashDamage + 1
+
+    -- Ink memberikan damage 0.1
+    _G.Call = 'damage'
+
+    if SplashDamage >= 5 then
+        _G.Call = 'kill'
+        return
+    end
+
+    playSound('inked')
+
+    cancelTween('inkSplashDisappears')
+    cancelTimer('InkScreenDestroy')
+
+    if luaSpriteExists('inkScreen') then
+        removeLuaSprite('inkScreen', true)
+    end
+
+    makeLuaSprite('inkScreen', 'Damage0'..SplashDamage, 0, 0)
+    scaleObject('inkScreen', 0.7, 0.7)
+    setObjectCamera('inkScreen', 'hud')
+
+    -- Transparansi agar note tetap terlihat
+    setProperty('inkScreen.alpha', InkAlpha)
+
+    addLuaSprite('inkScreen', true)
+
+    -- Posisi kanan atas (tetap seperti sebelumnya)
+    local screenWidth = getPropertyFromClass('flixel.FlxG', 'width')
+    local inkWidth = getProperty('inkScreen.width')
+
+    setProperty('inkScreen.x', screenWidth - inkWidth)
+    setProperty('inkScreen.y', 0)
+
+    runTimer('InkScreenDestroy', 3)
+end
+
+function onTweenCompleted(tag)
+    if tag == 'inkSplashDisappears' then
+        removeLuaSprite('inkScreen', true)
+        SplashDamage = 0
+    end
+end
+
+function onTimerCompleted(tag)
+    if tag == 'InkScreenDestroy' then
+        doTweenAlpha(
+            'inkSplashDisappears',
+            'inkScreen',
+            0,
+            2,
+            'sineIn'
+        )
+    end
+end

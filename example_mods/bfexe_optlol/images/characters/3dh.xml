@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Ahugy.png">
+	
+	
+	<SubTexture name="Idle0000" x="0" y="535.171271" width="129.5" height="278.828729" frameX="-105" frameY="-76.952732" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Left0000" x="751" y="0" width="139" height="278.329036" frameX="-105" frameY="-78.951504" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Left0001" x="590.5" y="254.843462" width="141.5" height="278.329036" frameX="-104" frameY="-80.450583" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Down0000" x="590.5" y="0" width="160.5" height="254.843462" frameX="-114.5" frameY="-88.945365" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Down0001" x="444.5" y="0" width="146" height="286.324125" frameX="-128.5" frameY="-63.960712" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Up0000" x="0" y="0" width="223.5" height="264.33763" frameX="-78" frameY="-91.943524" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Up0001" x="0" y="264.33763" width="214" height="270.83364" frameX="-65" frameY="-83.948435" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Right0000" x="223.5" y="0" width="221" height="261.339472" frameX="-50.5" frameY="-85.947207" frameWidth="360" frameHeight="359.779006" />
+	<SubTexture name="Right0001" x="223.5" y="261.339472" width="185.5" height="262.838551" frameX="-64" frameY="-86.946593" frameWidth="360" frameHeight="359.779006" />
+</TextureAtlas>

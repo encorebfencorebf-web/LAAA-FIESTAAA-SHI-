@@ -1,0 +1,58 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-600,
+				11
+			],
+			"anim": "firstDeath",
+			"fps": 10,
+			"name": "A",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-600,
+				11
+			],
+			"anim": "deathLoop",
+			"fps": 24,
+			"name": "B",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-600,
+				11
+			],
+			"anim": "deathConfirm",
+			"fps": 24,
+			"name": "C",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/bfdoeyover",
+	"position": [
+		40,
+		319.92
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		840,
+		-169.92
+	],
+	"sing_duration": 4,
+	"scale": 2.399476,
+	"_editor_isPlayer": true
+}

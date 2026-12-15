@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bfpred.png">
+	
+	
+	<SubTexture name="Idle0000" x="364.261609" y="348" width="177.383911" height="143.5" frameX="-77.449313" frameY="-111.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Idle0001" x="181.381295" y="348" width="182.880314" height="145.5" frameX="-74.950948" frameY="-109.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Idle0002" x="0" y="348" width="181.381295" height="147" frameX="-74.451275" frameY="-108" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Idle0003" x="404.235448" y="159.5" width="181.880968" height="149.5" frameX="-77.449313" frameY="-105.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Idle0004" x="586.116416" y="0" width="177.883584" height="149.5" frameX="-79.947678" frameY="-105.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Left0000" x="0" y="495" width="161.894048" height="151" frameX="-84.444735" frameY="-104" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Left0001" x="321.789405" y="495" width="159.895356" height="150.5" frameX="-84.444735" frameY="-104.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Up0000" x="176.384565" y="171" width="181.880968" height="164.5" frameX="-73.951602" frameY="-90.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Up0001" x="404.235448" y="0" width="181.880968" height="159.5" frameX="-73.451929" frameY="-95.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Right0000" x="586.116416" y="301.5" width="173.8862" height="151.5" frameX="-96.436887" frameY="-103.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Right0001" x="586.116416" y="149.5" width="174.885546" height="152" frameX="-89.441465" frameY="-103" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Dodge0000" x="189.376063" y="0" width="214.859385" height="148.5" frameX="-64.957489" frameY="-109" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Dodge0001" x="0" y="171" width="176.384565" height="177" frameX="-90.940484" frameY="-80.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Dodge0002" x="0" y="0" width="189.376063" height="171" frameX="-81.94637" frameY="-86.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Down0000" x="481.684761" y="495" width="161.894048" height="147.5" frameX="-92.439503" frameY="-110.5" frameWidth="359.764552" frameHeight="360" />
+	<SubTexture name="Down0001" x="161.894048" y="495" width="159.895356" height="151" frameX="-93.938522" frameY="-107" frameWidth="359.764552" frameHeight="360" />
+</TextureAtlas>

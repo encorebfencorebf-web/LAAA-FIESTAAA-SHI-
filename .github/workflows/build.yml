@@ -1,0 +1,108 @@
+name: Build
+
+on:
+  workflow_call:
+    inputs:
+      name:
+        required: true
+        type: string
+      os:
+        required: true
+        type: string
+      buildArgs:
+        required: true
+        type: string
+      artifactName:
+        required: true
+        type: string
+      artifactPath:
+        required: true
+        type: string
+
+env:
+  HAXE_VERSION: 4.3.4
+  PROJECT_NAME: PsychEngine
+  ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: true
+
+jobs:
+  build:
+    name: Build
+    runs-on: ${{ inputs.os }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@main
+
+      - name: Setup Haxe
+        uses: krdlab/setup-haxe@master
+        with:
+          haxe-version: ${{ env.HAXE_VERSION }}
+
+      - name: Setup Java 17
+        if: inputs.name == 'Android Universal'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Update APT
+        if: inputs.name == 'Linux'
+        run: |
+          sudo apt-get clean
+          sudo rm -rf /var/lib/apt/lists/*
+          sudo apt-get update --fix-missing
+
+      - name: Install libVLC
+        if: inputs.name == 'Linux'
+        run: sudo apt-get install -y libvlc-dev libvlccore-dev
+
+      - name: Install Libraries
+        run: |
+          haxelib install hmm --quiet
+          haxelib run hmm install --quiet
+
+      - name: Patch Flixel Android manifest bug
+        if: inputs.name == 'Android Universal'
+        run: |
+          HAXELIB_REPO=$(haxelib config)
+          FLIXEL_INCLUDE="$HAXELIB_REPO/flixel/5,6,1/include.xml"
+          echo "Patching $FLIXEL_INCLUDE"
+          test -f "$FLIXEL_INCLUDE" || { echo "include.xml not found in $FLIXEL_INCLUDE"; exit 1; }
+          perl -pi -e 's/ if="\$\{lime &ge; 8\.2\.0\}"//' "$FLIXEL_INCLUDE"
+          grep -n "appCategory" "$FLIXEL_INCLUDE"
+
+      - name: Configure Android
+        if: inputs.name == 'Android Universal'
+        run: |
+          haxelib run lime config ANDROID_SDK "$ANDROID_HOME"
+          haxelib run lime config ANDROID_NDK_ROOT "$ANDROID_NDK_LATEST_HOME"
+          haxelib run lime config JAVA_HOME "$JAVA_HOME"
+          haxelib run lime config ANDROID_SETUP true
+
+      - name: Compile
+        run: haxelib run lime build ${{ inputs.buildArgs }}
+
+      - name: Verify APK has arm32 + arm64
+        if: inputs.name == 'Android Universal'
+        run: |
+          APK=$(find export/release/android -name "*.apk" | head -n 1)
+          echo "APK: $APK"
+          test -n "$APK" || { echo "::error::APK tidak ditemukan"; exit 1; }
+          unzip -l "$APK" | grep -q "lib/armeabi-v7a/" || { echo "::error::arm32 (armeabi-v7a) tidak ada di APK"; exit 1; }
+          unzip -l "$APK" | grep -q "lib/arm64-v8a/"   || { echo "::error::arm64 (arm64-v8a) tidak ada di APK"; exit 1; }
+          echo "OK: APK berisi arm32 dan arm64"
+
+      - name: Make IPA
+        if: inputs.name == 'iOS'
+        run: |
+          cd export/release/ios/build/Release-iphoneos
+          mkdir Payload
+          mv *.app Payload
+          zip -r ${{ env.PROJECT_NAME }}.ipa Payload
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@main
+        with:
+          name: ${{ inputs.artifactName }}
+          path: ${{ inputs.artifactPath }}
+          if-no-files-found: error

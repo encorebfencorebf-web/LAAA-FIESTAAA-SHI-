@@ -1,0 +1,91 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-531,
+				-289
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-84,
+				-48
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-84,
+				-48
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				-84,
+				-48
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				-84,
+				-48
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-531,
+				-289
+			],
+			"anim": "a",
+			"fps": 12,
+			"name": "A",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Hugani",
+	"position": [
+		-1640,
+		-420
+	],
+	"healthicon": "hugy",
+	"flip_x": false,
+	"healthbar_colors": [
+		43,
+		39,
+		106
+	],
+	"camera_position": [
+		70,
+		-280
+	],
+	"sing_duration": 4,
+	"scale": 3.4,
+	"_editor_isPlayer": false
+}

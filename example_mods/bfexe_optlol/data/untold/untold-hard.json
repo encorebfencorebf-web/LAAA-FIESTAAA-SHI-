@@ -1,0 +1,3398 @@
+{
+	"player1": "bffla",
+	"notes": [
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[2400, 4, 0, "No Animation"]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[12000, 7, 225, ""],
+				[12300, 4, 225, ""],
+				[12600, 7, 225, ""],
+				[12900, 6, 0]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[13200, 4, 0],
+				[13350, 7, 0],
+				[13500, 5, 0],
+				[13800, 7, 150],
+				[13950, 5, 112.5]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[14400, 5, 0, ""],
+				[14550, 7, 0, ""],
+				[14700, 5, 0, ""],
+				[14850, 4, 0, ""],
+				[15000, 5, 0, ""],
+				[15150, 6, 0, ""],
+				[15300, 5, 0, ""],
+				[15450, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[15600, 5, 0],
+				[15675, 6, 0, ""],
+				[15750, 5, 0, ""],
+				[15825, 4, 0, ""],
+				[15900, 7, 0, ""],
+				[16050, 6, 225, ""],
+				[16350, 5, 75, ""],
+				[16500, 7, 225, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[16800, 6, 375, ""],
+				[16800, 0, 225, ""],
+				[17100, 3, 225, ""],
+				[17400, 0, 225, ""],
+				[17700, 2, 225, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[18000, 3, 0, ""],
+				[18150, 0, 0, ""],
+				[18300, 1, 0, ""],
+				[18600, 3, 150, ""],
+				[18750, 1, 112.5, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[19200, 1, 0, ""],
+				[19350, 0, 0, ""],
+				[19500, 1, 0, ""],
+				[19650, 3, 0, ""],
+				[19800, 1, 0, ""],
+				[19950, 2, 0, ""],
+				[20100, 1, 0, ""],
+				[20250, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[20400, 1, 0, ""],
+				[20475, 2, 0, ""],
+				[20550, 1, 0, ""],
+				[20625, 3, 0, ""],
+				[20700, 0, 0, ""],
+				[20850, 2, 225, ""],
+				[21150, 1, 75, ""],
+				[21300, 0, 225, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[21600, 3, 525, ""],
+				[21600, 7, 0, ""],
+				[21750, 5, 0, ""],
+				[21900, 6, 0, ""],
+				[22050, 5, 0, ""],
+				[22200, 4, 0, ""],
+				[22350, 5, 0, ""],
+				[22500, 6, 0, ""],
+				[22650, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[22800, 7, 0],
+				[22875, 5, 0],
+				[22950, 4, 0],
+				[23025, 5, 0],
+				[23100, 7, 0],
+				[23250, 7, 0],
+				[23400, 5, 0],
+				[23550, 4, 0],
+				[23700, 5, 262.5]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[24000, 7, 0],
+				[24075, 6, 0],
+				[24150, 4, 0],
+				[24225, 5, 0],
+				[24300, 7, 0],
+				[24375, 6, 0],
+				[24450, 4, 0],
+				[24525, 6, 0],
+				[24600, 5, 300],
+				[24900, 7, 0, ""],
+				[25050, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[25200, 4, 0, ""],
+				[25275, 6, 0],
+				[25350, 7, 0, ""],
+				[25425, 6, 0, ""],
+				[25500, 4, 0, ""],
+				[25575, 6, 0],
+				[25650, 7, 0, ""],
+				[25725, 6, 0, ""],
+				[25800, 5, 225, ""],
+				[26100, 4, 0, ""],
+				[26175, 6, 0, ""],
+				[26250, 4, 0, ""],
+				[26325, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[26400, 7, 375, ""],
+				[26400, 3, 0, ""],
+				[26550, 0, 0, ""],
+				[26700, 3, 0, ""],
+				[26850, 1, 0, ""],
+				[27000, 3, 0, ""],
+				[27150, 0, 0, ""],
+				[27300, 3, 0, ""],
+				[27450, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[27600, 3, 0, ""],
+				[27675, 0, 0, ""],
+				[27750, 2, 0, ""],
+				[27825, 3, 0, ""],
+				[27900, 1, 0, ""],
+				[28050, 1, 0, ""],
+				[28200, 0, 0, ""],
+				[28350, 1, 0, ""],
+				[28500, 0, 225, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[28800, 3, 0, ""],
+				[28875, 2, 0],
+				[28950, 0, 0],
+				[29025, 1, 0, ""],
+				[29100, 3, 0, ""],
+				[29175, 1, 0],
+				[29250, 0, 0],
+				[29325, 3, 0],
+				[29400, 2, 225, ""],
+				[29700, 1, 0, ""],
+				[29850, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[30000, 2, 0, ""],
+				[30075, 0, 0, ""],
+				[30150, 3, 0, ""],
+				[30225, 1, 0, ""],
+				[30300, 2, 0, ""],
+				[30375, 0, 0, ""],
+				[30450, 3, 0, ""],
+				[30525, 1, 0, ""],
+				[30600, 0, 225, ""],
+				[30900, 1, 0, ""],
+				[30975, 2, 0],
+				[31050, 0, 0],
+				[31125, 2, 0]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[31200, 3, 525, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[32400, 5, 0],
+				[32550, 4, 0, ""],
+				[32700, 5, 525, ""],
+				[33300, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[33600, 7, 0, ""],
+				[33750, 5, 0, ""],
+				[33900, 6, 0, ""],
+				[34050, 5, 0, ""],
+				[34200, 4, 225, ""],
+				[34500, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[34800, 5, 0],
+				[34875, 4, 0, ""],
+				[34950, 7, 0, ""],
+				[35025, 5, 0, ""],
+				[35100, 7, 0, ""],
+				[35250, 6, 0, ""],
+				[35400, 4, 225, ""],
+				[35700, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[36000, 4, 0],
+				[36150, 5, 0, ""],
+				[36225, 4, 0, ""],
+				[36300, 6, 525, ""],
+				[36900, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[37200, 6, 150, ""],
+				[37200, 3, 0, ""],
+				[37350, 0, 0, ""],
+				[37500, 1, 525, ""],
+				[38100, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[38400, 2, 0, ""],
+				[38550, 3, 0, ""],
+				[38700, 0, 0, ""],
+				[38850, 2, 0, ""],
+				[39000, 1, 225, ""],
+				[39300, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[39600, 1, 0, ""],
+				[39675, 0, 0, ""],
+				[39750, 3, 0, ""],
+				[39825, 1, 0, ""],
+				[39900, 3, 75, ""],
+				[40050, 2, 75, ""],
+				[40200, 0, 225, ""],
+				[40500, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[40800, 0, 0, ""],
+				[40875, 2, 0, ""],
+				[40950, 3, 0, ""],
+				[41025, 0, 0, ""],
+				[41100, 2, 525, ""],
+				[41700, 0, 75, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[42000, 3, 225, ""],
+				[42000, 6, 0],
+				[42037.5, 7, 0],
+				[42075, 5, 0, ""],
+				[42075, 4, 0],
+				[42150, 6, 0, ""],
+				[42150, 7, 0],
+				[42187.5, 5, 0],
+				[42225, 4, 0],
+				[42300, 7, 0, ""],
+				[42450, 7, 0, ""],
+				[42600, 5, 0, ""],
+				[42825, 4, 0, ""],
+				[43050, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[43200, 5, 0, ""],
+				[43200, 6, 0],
+				[43275, 4, 0, ""],
+				[43312.5, 7, 0],
+				[43350, 5, 0, ""],
+				[43425, 4, 0, ""],
+				[43425, 6, 0],
+				[43500, 7, 0, ""],
+				[43650, 7, 0, ""],
+				[43800, 6, 0, ""],
+				[44025, 5, 0, ""],
+				[44250, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[44400, 4, 0, ""],
+				[44400, 5, 0],
+				[44475, 7, 0, ""],
+				[44475, 6, 0],
+				[44550, 4, 0, ""],
+				[44587.5, 5, 0],
+				[44625, 7, 0, ""],
+				[44700, 6, 0, ""],
+				[44850, 6, 0, ""],
+				[45000, 5, 0, ""],
+				[45225, 7, 0, ""],
+				[45450, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[45600, 4, 0, ""],
+				[45600, 6, 0],
+				[45675, 6, 0, ""],
+				[45675, 5, 0],
+				[45750, 7, 0, ""],
+				[45750, 4, 0],
+				[45825, 6, 0, ""],
+				[45825, 5, 0],
+				[45900, 5, 0, ""],
+				[46050, 5, 0, ""],
+				[46200, 6, 0, ""],
+				[46425, 7, 0, ""],
+				[46650, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[46800, 3, 0, ""],
+				[46800, 4, 225, ""],
+				[46875, 1, 0, ""],
+				[46950, 0, 0, ""],
+				[47025, 1, 0, ""],
+				[47100, 3, 0, ""],
+				[47250, 3, 0, ""],
+				[47400, 2, 0, ""],
+				[47625, 0, 0, ""],
+				[47850, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[48000, 2, 0, ""],
+				[48075, 3, 0, ""],
+				[48150, 2, 0, ""],
+				[48225, 0, 0, ""],
+				[48300, 2, 0, ""],
+				[48450, 2, 0, ""],
+				[48600, 3, 0, ""],
+				[48825, 2, 0, ""],
+				[49050, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[49200, 1, 0, ""],
+				[49275, 0, 0, ""],
+				[49350, 1, 0, ""],
+				[49425, 2, 0, ""],
+				[49500, 1, 0, ""],
+				[49650, 1, 0, ""],
+				[49800, 2, 0, ""],
+				[50025, 3, 0, ""],
+				[50250, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[50400, 0, 0, ""],
+				[50475, 2, 0, ""],
+				[50550, 3, 0, ""],
+				[50625, 2, 0, ""],
+				[50700, 0, 0, ""],
+				[50850, 0, 0, ""],
+				[51000, 0, 0, ""],
+				[51225, 2, 0, ""],
+				[51450, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[51600, 1, 0, ""],
+				[51750, 1, 0, ""],
+				[51900, 1, 0, ""],
+				[52050, 2, 0, ""],
+				[52200, 0, 225, ""],
+				[52500, 3, 225, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[52800, 0, 225, ""],
+				[53100, 2, 225, ""],
+				[53400, 0, 0, ""],
+				[53550, 3, 0, ""],
+				[53700, 1, 75, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[54000, 1, 225, ""],
+				[54600, 3, 0, ""],
+				[54750, 2, 0, ""],
+				[54900, 1, 0, ""],
+				[55050, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[55200, 1, 0, ""],
+				[55350, 2, 0, ""],
+				[55500, 1, 0, ""],
+				[55650, 0, 0, ""],
+				[55800, 1, 0, ""],
+				[55950, 2, 0, ""],
+				[56100, 1, 0, ""],
+				[56250, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[56400, 1, 225, ""],
+				[56700, 2, 225, ""],
+				[57000, 7, 225, ""],
+				[57000, 0, 525, ""],
+				[57300, 6, 225, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[57600, 4, 225, ""],
+				[57900, 6, 225, ""],
+				[58200, 4, 0, ""],
+				[58350, 7, 0, ""],
+				[58500, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[58800, 5, 225, ""],
+				[59400, 7, 0, ""],
+				[59550, 6, 0, ""],
+				[59700, 5, 0, ""],
+				[59850, 4, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[60000, 5, 0, ""],
+				[60150, 6, 0, ""],
+				[60300, 5, 0, ""],
+				[60450, 4, 0, ""],
+				[60600, 5, 0, ""],
+				[60750, 7, 0, ""],
+				[60900, 5, 0, ""],
+				[61050, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[61200, 5, 225, ""],
+				[61500, 6, 225, ""],
+				[61800, 3, 0, ""],
+				[61800, 7, 525, ""],
+				[61950, 0, 0, ""],
+				[62100, 3, 0, ""],
+				[62250, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[62400, 3, 0, ""],
+				[62550, 0, 0, ""],
+				[62700, 3, 0, ""],
+				[62850, 1, 0, ""],
+				[63000, 3, 0, ""],
+				[63075, 0, 0, ""],
+				[63150, 2, 0, ""],
+				[63225, 3, 0, ""],
+				[63300, 1, 0, ""],
+				[63450, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[63600, 0, 0, ""],
+				[63750, 1, 0, ""],
+				[63900, 0, 225, ""],
+				[64200, 3, 0, ""],
+				[64275, 0, 0, ""],
+				[64350, 2, 0, ""],
+				[64425, 1, 0, ""],
+				[64500, 3, 0, ""],
+				[64575, 0, 0, ""],
+				[64650, 2, 0, ""],
+				[64725, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[64800, 2, 225, ""],
+				[65100, 1, 0, ""],
+				[65250, 1, 0, ""],
+				[65400, 2, 0, ""],
+				[65475, 0, 0, ""],
+				[65550, 3, 0, ""],
+				[65625, 1, 0, ""],
+				[65700, 2, 0, ""],
+				[65775, 0, 0, ""],
+				[65850, 3, 0, ""],
+				[65925, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[66000, 0, 225, ""],
+				[66300, 1, 0],
+				[66375, 2, 0],
+				[66450, 0, 0, ""],
+				[66525, 2, 0],
+				[66600, 3, 525, ""],
+				[66600, 7, 0, ""],
+				[66750, 4, 0, ""],
+				[66900, 7, 0, ""],
+				[67050, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[67200, 7, 0, ""],
+				[67350, 4, 0, ""],
+				[67500, 7, 0, ""],
+				[67500, 0, 225, ""],
+				[67650, 5, 0, ""],
+				[67800, 7, 0, ""],
+				[67800, 2, 525, ""],
+				[67875, 4, 0, ""],
+				[67950, 6, 0, ""],
+				[68025, 7, 0, ""],
+				[68100, 5, 0, ""],
+				[68250, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[68400, 4, 0, ""],
+				[68400, 0, 525, ""],
+				[68550, 5, 0, ""],
+				[68700, 4, 225, ""],
+				[69000, 7, 0, ""],
+				[69000, 1, 525, ""],
+				[69075, 6, 0, ""],
+				[69150, 5, 0, ""],
+				[69225, 4, 0, ""],
+				[69300, 7, 0, ""],
+				[69375, 6, 0, ""],
+				[69450, 5, 0, ""],
+				[69525, 4, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[69600, 6, 225, ""],
+				[69900, 5, 0, ""],
+				[69900, 2, 0, ""],
+				[70050, 5, 0, ""],
+				[70050, 1, 0, ""],
+				[70200, 6, 0, ""],
+				[70200, 0, 525, ""],
+				[70275, 4, 0, ""],
+				[70350, 7, 0, ""],
+				[70425, 5, 0, ""],
+				[70500, 6, 0, ""],
+				[70575, 4, 0, ""],
+				[70650, 7, 0, ""],
+				[70725, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[70800, 4, 225, ""],
+				[70800, 2, 525, ""],
+				[71100, 5, 0, ""],
+				[71175, 5, 0, ""],
+				[71250, 6, 0, ""],
+				[71325, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 180,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[81000, 0, 225, ""],
+				[81300, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"gfSection": true,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[81600, 0, 0, ""],
+				[81750, 1, 0, ""],
+				[82050, 0, 0, ""],
+				[82200, 0, 225, ""],
+				[82500, 2, 0, ""],
+				[82650, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[82800, 1, 225, ""],
+				[83100, 2, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[84000, 3, 0, ""],
+				[84150, 2, 0, ""],
+				[84300, 0, 225, ""],
+				[84600, 2, 225, ""],
+				[85050, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[85200, 0, 0, ""],
+				[85350, 2, 0, ""],
+				[85500, 1, 225, ""],
+				[85800, 3, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[86400, 0, 0, ""],
+				[86550, 2, 0, ""],
+				[86700, 3, 225, ""],
+				[87000, 0, 225, ""],
+				[87300, 2, 0, ""],
+				[87450, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[87600, 2, 225, ""],
+				[87900, 1, 225, ""],
+				[88200, 2, 225, ""],
+				[88500, 1, 0, ""],
+				[88650, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[88800, 0, 225, ""],
+				[89100, 1, 225, ""],
+				[89400, 2, 225, ""],
+				[89700, 1, 0, ""],
+				[89850, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[90000, 2, 225, ""],
+				[90300, 1, 225, ""],
+				[90600, 4, 0, ""],
+				[90600, 3, 0],
+				[90750, 7, 0, ""],
+				[90900, 5, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[91500, 7, 0, ""],
+				[91800, 6, 0, ""],
+				[91950, 7, 0, ""],
+				[92100, 4, 0, ""],
+				[92250, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[92400, 5, 225],
+				[92700, 4, 0],
+				[93000, 5, 0],
+				[93075, 4, 0],
+				[93150, 7, 0],
+				[93225, 5, 0],
+				[93300, 7, 0],
+				[93450, 6, 0]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[93600, 4, 225, ""],
+				[93900, 6, 0, ""],
+				[94200, 7, 0, "Hurt Note"],
+				[94275, 6, 0, "Hurt Note"],
+				[94350, 4, 0, "Hurt Note"],
+				[94425, 7, 0, "Hurt Note"],
+				[94500, 6, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[95100, 5, 75, ""],
+				[95400, 3, 0, ""],
+				[95400, 7, 225, ""],
+				[95550, 0, 0, ""],
+				[95700, 1, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[96300, 3, 0, ""],
+				[96600, 2, 0, ""],
+				[96750, 3, 0, ""],
+				[96900, 0, 0, ""],
+				[97050, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[97200, 1, 225, ""],
+				[97500, 0, 0, ""],
+				[97800, 1, 0, ""],
+				[97875, 0, 0, ""],
+				[97950, 3, 0, ""],
+				[98025, 1, 0, ""],
+				[98100, 3, 75, ""],
+				[98266.875, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[98400, 0, 225, ""],
+				[98700, 2, 0, ""],
+				[99000, 0, 0, ""],
+				[99075, 2, 0, ""],
+				[99150, 3, 0, ""],
+				[99225, 0, 0, ""],
+				[99300, 2, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[99900, 0, 75, ""],
+				[100200, 3, 225, ""],
+				[100200, 7, 0, "Hurt Note"],
+				[100275, 5, 0, "Hurt Note"],
+				[100350, 4, 0, "Hurt Note"],
+				[100425, 5, 0, "Hurt Note"],
+				[100500, 7, 0, ""],
+				[100650, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[100800, 6, 0, ""],
+				[101025, 4, 0, ""],
+				[101250, 4, 0, ""],
+				[101400, 6, 0, "Hurt Note"],
+				[101475, 7, 0, "Hurt Note"],
+				[101550, 6, 0, "Hurt Note"],
+				[101625, 4, 0, ""],
+				[101700, 6, 0, ""],
+				[101850, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[102000, 7, 0, ""],
+				[102225, 6, 0, ""],
+				[102450, 6, 0, ""],
+				[102600, 5, 0, "Hurt Note"],
+				[102675, 4, 0, "Hurt Note"],
+				[102750, 5, 0, "Hurt Note"],
+				[102825, 6, 0, ""],
+				[102900, 5, 0, ""],
+				[103050, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[103200, 6, 0, ""],
+				[103425, 7, 0, ""],
+				[103650, 7, 0, ""],
+				[103800, 4, 0, ""],
+				[103875, 6, 0, "Hurt Note"],
+				[103950, 7, 0, "Hurt Note"],
+				[104025, 6, 0, "Hurt Note"],
+				[104100, 4, 0, ""],
+				[104250, 4, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[104400, 4, 0, ""],
+				[104625, 6, 0, ""],
+				[104850, 6, 0, ""],
+				[105000, 3, 0, ""],
+				[105000, 4, 225, ""],
+				[105075, 1, 0, ""],
+				[105150, 0, 0, ""],
+				[105225, 1, 0, ""],
+				[105300, 3, 0, ""],
+				[105450, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[105600, 2, 0, ""],
+				[105825, 0, 0, ""],
+				[106050, 0, 0, ""],
+				[106200, 2, 0, ""],
+				[106275, 3, 0, ""],
+				[106350, 2, 0, ""],
+				[106425, 0, 0, ""],
+				[106500, 2, 0, ""],
+				[106650, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[106800, 3, 0, ""],
+				[107025, 2, 0, ""],
+				[107250, 2, 0, ""],
+				[107400, 1, 0, ""],
+				[107475, 0, 0, ""],
+				[107550, 1, 0, ""],
+				[107625, 2, 0, ""],
+				[107700, 1, 0, ""],
+				[107850, 1, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[108000, 2, 0, ""],
+				[108225, 3, 0, ""],
+				[108450, 3, 0, ""],
+				[108600, 0, 0, ""],
+				[108675, 2, 0, ""],
+				[108750, 3, 0, ""],
+				[108825, 2, 0, ""],
+				[108900, 0, 0, ""],
+				[109050, 0, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[109200, 0, 0, ""],
+				[109425, 2, 0, ""],
+				[109650, 2, 0, ""],
+				[109800, 3, 225, ""],
+				[109800, 0, 1125, ""],
+				[109800, 7, 0, ""],
+				[109950, 4, 0, ""],
+				[110100, 5, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[110700, 4, 0, ""],
+				[111000, 2, 1125, ""],
+				[111000, 6, 0, ""],
+				[111150, 7, 0, ""],
+				[111300, 4, 0, ""],
+				[111450, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[111600, 6, 225, ""],
+				[111900, 5, 75, ""],
+				[112200, 1, 1125, ""],
+				[112200, 7, 0, ""],
+				[112200, 5, 0, "Hurt Note"],
+				[112275, 4, 0, ""],
+				[112350, 7, 0, ""],
+				[112350, 6, 0, "Hurt Note"],
+				[112425, 5, 0, ""],
+				[112425, 4, 0, "Hurt Note"],
+				[112500, 7, 0, ""],
+				[112650, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[112800, 4, 225, ""],
+				[113100, 5, 0, ""],
+				[113400, 3, 1125, ""],
+				[113400, 7, 75, ""],
+				[113550, 6, 0, ""],
+				[113700, 4, 75, ""],
+				[113850, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[114000, 7, 225, ""],
+				[114300, 6, 225, ""],
+				[114600, 3, 0, ""],
+				[114600, 3, 0, ""],
+				[114600, 5, 1125, ""],
+				[114750, 0, 0, ""],
+				[114900, 1, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[115500, 0, 0, ""],
+				[115500, 0, 0, ""],
+				[115800, 1, 0, ""],
+				[115800, 6, 1125, ""],
+				[115950, 3, 0, ""],
+				[115950, 3, 0, ""],
+				[116100, 0, 0, ""],
+				[116100, 0, 0, ""],
+				[116250, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[116400, 0, 225, ""],
+				[116700, 2, 75, ""],
+				[117000, 5, 1125, ""],
+				[117000, 3, 0, ""],
+				[117075, 0, 0, ""],
+				[117150, 2, 0, ""],
+				[117225, 1, 0, ""],
+				[117300, 3, 0, ""],
+				[117450, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[117600, 0, 225, ""],
+				[117900, 3, 0, ""],
+				[118200, 7, 1125, ""],
+				[118200, 1, 0, ""],
+				[118350, 3, 0, ""],
+				[118500, 0, 0, ""],
+				[118650, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[118800, 0, 225, ""],
+				[119100, 1, 225, ""],
+				[119400, 5, 0, ""],
+				[119400, 0, 1125, ""],
+				[119400, 3, 225, ""],
+				[119475, 7, 0, ""],
+				[119550, 5, 0, ""],
+				[119625, 4, 0, ""],
+				[119700, 5, 0, ""],
+				[119850, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[120000, 6, 0, ""],
+				[120225, 4, 0, ""],
+				[120300, 7, 75, ""],
+				[120450, 5, 0, ""],
+				[120600, 2, 1125, ""],
+				[120600, 6, 0, ""],
+				[120750, 7, 0, ""],
+				[120900, 4, 0, ""],
+				[121050, 5, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[121200, 6, 0, ""],
+				[121350, 5, 0, ""],
+				[121500, 4, 225, ""],
+				[121800, 1, 1125, ""],
+				[121800, 6, 75, ""],
+				[121950, 5, 0, ""],
+				[122100, 7, 0, ""],
+				[122250, 4, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[122400, 7, 0, ""],
+				[122550, 5, 0, ""],
+				[122700, 7, 225, ""],
+				[123000, 3, 1125, ""],
+				[123000, 6, 0, ""],
+				[123150, 4, 0, ""],
+				[123300, 5, 0, ""],
+				[123450, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[123600, 4, 75, ""],
+				[123750, 7, 0, ""],
+				[123900, 6, 75, ""],
+				[124050, 5, 0, ""],
+				[124200, 3, 0, ""],
+				[124200, 6, 1125, ""],
+				[124275, 1, 0, ""],
+				[124350, 0, 0, ""],
+				[124425, 1, 0, ""],
+				[124500, 3, 0, ""],
+				[124650, 3, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[124800, 2, 0, ""],
+				[125025, 1, 150, ""],
+				[125250, 3, 0, ""],
+				[125400, 0, 0, ""],
+				[125400, 5, 1125, ""],
+				[125550, 2, 0, ""],
+				[125700, 3, 0, ""],
+				[125850, 2, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[126000, 0, 0, ""],
+				[126150, 2, 0, ""],
+				[126300, 3, 225, ""],
+				[126600, 0, 0, ""],
+				[126600, 7, 1125, ""],
+				[126750, 3, 0, ""],
+				[126900, 3, 0, ""],
+				[127050, 2, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[127200, 0, 0, ""],
+				[127350, 3, 0, ""],
+				[127500, 0, 225, ""],
+				[127800, 1, 0, ""],
+				[127800, 5, 525, ""],
+				[127950, 3, 0, ""],
+				[128100, 0, 0, ""],
+				[128250, 3, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[128400, 0, 0, ""],
+				[128400, 3, 0, "Fallrock"],
+				[128400, 1, 0, "Fallrock"],
+				[128475, 1, 0, "Fallrock"],
+				[128512.5, 1, 0, "Fallrock"],
+				[128550, 3, 0, ""],
+				[128550, 0, 0, "Fallrock"],
+				[128550, 2, 0, "Fallrock"],
+				[128662.5, 2, 0, "Fallrock"],
+				[128700, 0, 0, ""],
+				[128700, 3, 0, "Fallrock"],
+				[128850, 1, 0, ""],
+				[128850, 0, 0, "Fallrock"],
+				[128850, 2, 0, "Fallrock"],
+				[129000, 1, 225, ""],
+				[129000, 5, 0, ""],
+				[129000, 0, 0, "Fallrock"],
+				[129000, 2, 0, "Fallrock"],
+				[129150, 4, 0, ""],
+				[129300, 6, 525, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[129862.5, 0, 0, "Fallrock"],
+				[129900, 7, 0, ""],
+				[130162.5, 2, 0, "Fallrock"],
+				[130200, 5, 0, ""],
+				[130350, 7, 0, ""],
+				[130387.5, 2, 0, "Fallrock"],
+				[130500, 4, 0, ""],
+				[130537.5, 1, 0, "Fallrock"],
+				[130650, 7, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[130800, 6, 225, ""],
+				[130987.5, 2, 0, "Fallrock"],
+				[131100, 5, 0, ""],
+				[131287.5, 1, 0, "Fallrock"],
+				[131400, 4, 0, ""],
+				[131475, 5, 0, ""],
+				[131512.5, 2, 0, "Fallrock"],
+				[131550, 7, 0, ""],
+				[131625, 5, 0, ""],
+				[131625, 2, 0, "Fallrock"],
+				[131700, 6, 0, ""],
+				[131850, 7, 0, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[132000, 6, 225, ""],
+				[132187.5, 1, 0, "Fallrock"],
+				[132300, 4, 75, ""],
+				[132337.5, 1, 0, "Fallrock"],
+				[132450, 0, 0, "Fallrock"],
+				[132600, 5, 0, ""],
+				[132637.5, 1, 0, "Fallrock"],
+				[132675, 4, 0, ""],
+				[132750, 7, 0, ""],
+				[132787.5, 2, 0, "Fallrock"],
+				[132825, 6, 0, ""],
+				[132900, 4, 525, ""]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[133425, 1, 0, "Fallrock"],
+				[133500, 7, 0, ""],
+				[133800, 6, 225, ""],
+				[133800, 0, 0, ""],
+				[133800, 2, 0, "Fallrock"],
+				[133950, 1, 0, ""],
+				[133950, 3, 0, "Fallrock"],
+				[134100, 0, 525, ""],
+				[134137.5, 2, 0, "Fallrock"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[134700, 2, 0, ""],
+				[134700, 1, 0, "Fallrock"],
+				[135000, 1, 0, ""],
+				[135000, 3, 0, "Fallrock"],
+				[135150, 0, 0, ""],
+				[135150, 2, 0, "Fallrock"],
+				[135300, 1, 0, ""],
+				[135300, 3, 0, "Fallrock"],
+				[135450, 2, 0, ""],
+				[135450, 0, 0, "Fallrock"]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[135600, 0, 225, ""],
+				[135900, 1, 0, ""],
+				[136200, 1, 0, ""],
+				[136200, 3, 0, "Fallrock"],
+				[136275, 0, 0, ""],
+				[136350, 1, 0, ""],
+				[136350, 3, 0, "Fallrock"],
+				[136425, 2, 0, ""],
+				[136500, 0, 0, ""],
+				[136650, 3, 0, ""],
+				[136650, 0, 0, "Fallrock"]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[136800, 1, 225, ""],
+				[137100, 3, 0, ""],
+				[137400, 2, 0, ""],
+				[137400, 0, 0, "Fallrock"],
+				[137475, 3, 0, ""],
+				[137550, 0, 0, ""],
+				[137550, 1, 0, "Fallrock"],
+				[137625, 2, 0, ""],
+				[137700, 3, 525, ""],
+				[137700, 0, 0, "Fallrock"]
+			],
+			"sectionBeats": 4,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[138300, 1, 75, ""],
+				[138300, 3, 0, "Fallrock"],
+				[138600, 0, 225, ""],
+				[138600, 5, 0, "Hurt Note"],
+				[138600, 2, 0, "Fallrock"],
+				[138675, 4, 0, "Hurt Note"],
+				[138750, 7, 0, "Hurt Note"],
+				[138825, 6, 0, "Hurt Note"],
+				[138900, 5, 0, "Hurt Note"],
+				[139050, 5, 0, "Hurt Note"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[139200, 7, 0, ""],
+				[139425, 6, 0, ""],
+				[139650, 4, 0, ""],
+				[139800, 7, 0, "Hurt Note"],
+				[139875, 6, 0, "Hurt Note"],
+				[139950, 4, 0, "Hurt Note"],
+				[140025, 5, 0, "Hurt Note"],
+				[140100, 7, 0, "Hurt Note"],
+				[140250, 7, 0, "Hurt Note"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[140400, 6, 0, ""],
+				[140625, 4, 0, ""],
+				[140850, 5, 0, ""],
+				[141000, 7, 0, "Hurt Note"],
+				[141075, 6, 0, "Hurt Note"],
+				[141150, 4, 0, "Hurt Note"],
+				[141225, 5, 0, "Hurt Note"],
+				[141300, 7, 0, "Hurt Note"],
+				[141450, 7, 0, "Hurt Note"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[141600, 6, 0, ""],
+				[141825, 4, 0, ""],
+				[142050, 5, 0, ""],
+				[142200, 6, 0, "Hurt Note"],
+				[142275, 3, 0, "Hurt Note"],
+				[142350, 4, 0, "Hurt Note"],
+				[142425, 5, 0, "Hurt Note"],
+				[142500, 6, 0, "Hurt Note"],
+				[142650, 6, 0, "Hurt Note"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[142800, 7, 0, ""],
+				[143025, 6, 0, ""],
+				[143250, 4, 0, ""],
+				[143400, 5, 225, ""],
+				[143400, 0, 0, ""],
+				[143400, 3, 0, "Fallrock"],
+				[143475, 2, 0, ""],
+				[143550, 1, 0, ""],
+				[143550, 0, 0, "Fallrock"],
+				[143625, 2, 0, ""],
+				[143700, 0, 0, ""],
+				[143700, 3, 0, "Fallrock"],
+				[143850, 0, 0, ""],
+				[143850, 3, 0, "Fallrock"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[144000, 3, 0, ""],
+				[144000, 0, 0, "Fallrock"],
+				[144225, 1, 0, ""],
+				[144450, 1, 0, ""],
+				[144450, 2, 0, "Fallrock"],
+				[144600, 0, 0, ""],
+				[144675, 1, 0, ""],
+				[144750, 0, 0, ""],
+				[144825, 3, 0, ""],
+				[144900, 1, 0, ""],
+				[145050, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[145200, 2, 0, ""],
+				[145200, 1, 0, "Fallrock"],
+				[145425, 3, 0, ""],
+				[145425, 0, 0, "Fallrock"],
+				[145650, 3, 0, ""],
+				[145650, 0, 0, "Fallrock"],
+				[145800, 0, 0, ""],
+				[145875, 1, 0, ""],
+				[145950, 2, 0, ""],
+				[146025, 1, 0, ""],
+				[146100, 0, 0, ""],
+				[146250, 0, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 200
+		},
+		{
+			"sectionNotes": [
+				[146400, 1, 0, ""],
+				[146400, 2, 0, "Fallrock"],
+				[146625, 0, 0, ""],
+				[146625, 3, 0, "Fallrock"],
+				[146850, 0, 0, ""],
+				[146850, 3, 0, "Fallrock"],
+				[147000, 2, 0, ""],
+				[147075, 3, 0, ""],
+				[147150, 2, 0, ""],
+				[147225, 0, 0, ""],
+				[147300, 2, 0, ""],
+				[147450, 2, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[147600, 2, 0, ""],
+				[147600, 1, 0, "Fallrock"],
+				[147825, 1, 0, ""],
+				[147825, 2, 0, "Fallrock"],
+				[148050, 1, 0, ""],
+				[148050, 1, 0, ""],
+				[148050, 2, 0, "Fallrock"],
+				[148200, 7, 0, ""],
+				[148200, 3, 1125, ""],
+				[148350, 4, 0, ""],
+				[148500, 5, 525, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[149100, 4, 0, ""],
+				[149400, 6, 0, ""],
+				[149400, 1, 1125, ""],
+				[149400, 2, 0, "Fallrock"],
+				[149400, 3, 0, "Fallrock"],
+				[149400, 0, 0, "Fallrock"],
+				[149550, 7, 0, ""],
+				[149700, 4, 0, ""],
+				[149850, 5, 0, ""]
+			],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[150000, 6, 225, ""],
+				[150300, 5, 75, ""],
+				[150600, 7, 0, ""],
+				[150600, 0, 1125, ""],
+				[150600, 1, 0, "Fallrock"],
+				[150600, 2, 0, "Fallrock"],
+				[150600, 3, 0, "Fallrock"],
+				[150675, 4, 0, ""],
+				[150750, 7, 0, ""],
+				[150825, 5, 0, ""],
+				[150900, 7, 0, ""],
+				[151050, 6, 0, ""]
+			],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[151200, 4, 225, ""],
+				[151500, 5, 0, ""],
+				[151800, 7, 0, ""],
+				[151800, 2, 1125, ""],
+				[151800, 1, 0, "Fallrock"],
+				[151800, 0, 0, "Fallrock"],
+				[151800, 3, 0, "Fallrock"],
+				[151950, 6, 0, ""],
+				[152100, 4, 0, ""],
+				[152250, 5, 375, ""]
+			],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[152700, 6, 225, ""],
+				[153000, 5, 1125, ""],
+				[153000, 0, 0, ""],
+				[153000, 3, 0, "Fallrock"],
+				[153150, 1, 0, ""],
+				[153150, 2, 0, "Fallrock"],
+				[153300, 0, 525, ""],
+				[153300, 3, 0, "Fallrock"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[153900, 1, 0, ""],
+				[153900, 2, 0, "Fallrock"],
+				[154200, 6, 1125, ""],
+				[154200, 0, 0, ""],
+				[154200, 3, 0, "Fallrock"],
+				[154350, 2, 0, ""],
+				[154350, 0, 0, "Fallrock"],
+				[154500, 1, 0, ""],
+				[154500, 3, 0, "Fallrock"],
+				[154650, 0, 0, ""],
+				[154650, 2, 0, "Fallrock"]
+			],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[154800, 1, 225, ""],
+				[154800, 2, 0, "Fallrock"],
+				[155100, 3, 0, ""],
+				[155100, 0, 0, "Fallrock"],
+				[155400, 5, 1125, ""],
+				[155400, 1, 0, ""],
+				[155400, 3, 0, "Fallrock"],
+				[155475, 2, 0, ""],
+				[155475, 0, 0, "Fallrock"],
+				[155550, 1, 0, ""],
+				[155625, 2, 0, ""],
+				[155625, 3, 0, "Fallrock"],
+				[155700, 0, 75, ""],
+				[155850, 3, 75, ""]
+			],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[156000, 1, 225, ""],
+				[156300, 2, 75, ""],
+				[156300, 0, 0, "Fallrock"],
+				[156450, 1, 0, "Fallrock"],
+				[156600, 7, 1125, ""],
+				[156600, 0, 0, ""],
+				[156750, 2, 0, ""],
+				[156900, 1, 0, ""],
+				[157050, 0, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[157200, 2, 225, ""],
+				[157237.5, 3, 0, "Fallrock"],
+				[157500, 0, 225, ""],
+				[157500, 1, 0, "Fallrock"],
+				[157800, 5, 0, ""],
+				[157800, 3, 1125, ""],
+				[157800, 0, 0, "Fallrock"],
+				[157800, 2, 0, "Fallrock"],
+				[157837.5, 1, 0, "Fallrock"],
+				[157875, 7, 0, ""],
+				[157950, 5, 0, ""],
+				[158025, 4, 0, ""],
+				[158100, 5, 0, ""],
+				[158250, 5, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[158400, 6, 0, ""],
+				[158625, 7, 150, ""],
+				[158625, 4, 0, ""],
+				[158625, 0, 0, "Fallrock"],
+				[158737.5, 2, 0, "Fallrock"],
+				[158850, 5, 0, ""],
+				[159000, 6, 0, ""],
+				[159000, 1, 1125, ""],
+				[159000, 2, 0, "Fallrock"],
+				[159000, 3, 0, "Fallrock"],
+				[159150, 7, 0, ""],
+				[159300, 4, 0, ""],
+				[159450, 5, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[159600, 6, 0, ""],
+				[159637.5, 2, 0, "Fallrock"],
+				[159750, 5, 0, ""],
+				[159900, 7, 225, ""],
+				[159900, 4, 225, ""],
+				[159900, 2, 0, "Fallrock"],
+				[159900, 3, 0, "Fallrock"],
+				[160200, 6, 75, ""],
+				[160200, 0, 1125, ""],
+				[160200, 3, 0, "Fallrock"],
+				[160350, 5, 0, ""],
+				[160500, 7, 0, ""],
+				[160650, 4, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[160800, 7, 0, ""],
+				[160912.5, 2, 0, "Fallrock"],
+				[160912.5, 3, 0, "Fallrock"],
+				[160950, 5, 0, ""],
+				[161100, 7, 225, ""],
+				[161137.5, 2, 0, "Fallrock"],
+				[161400, 6, 0, ""],
+				[161400, 2, 1125, ""],
+				[161400, 1, 0, "Fallrock"],
+				[161400, 0, 0, "Fallrock"],
+				[161475, 0, 0, "Fallrock"],
+				[161475, 1, 0, "Fallrock"],
+				[161550, 4, 0, ""],
+				[161625, 0, 0, "Fallrock"],
+				[161700, 5, 0, ""],
+				[161700, 0, 0, "Fallrock"],
+				[161700, 1, 0, "Fallrock"],
+				[161850, 6, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [
+				[162000, 4, 0, ""],
+				[162150, 5, 0, ""],
+				[162300, 7, 0, ""],
+				[162450, 6, 0, ""],
+				[162600, 7, 1125, ""],
+				[162600, 0, 0, ""],
+				[162600, 3, 0, "Fallrock"],
+				[162675, 2, 0, ""],
+				[162675, 0, 0, "Fallrock"],
+				[162750, 1, 0, ""],
+				[162750, 3, 0, "Fallrock"],
+				[162825, 2, 0, ""],
+				[162900, 0, 0, ""],
+				[163050, 0, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[163200, 3, 0, ""],
+				[163200, 1, 0, "Fallrock"],
+				[163350, 2, 0, "Fallrock"],
+				[163425, 0, 150, ""],
+				[163650, 2, 0, ""],
+				[163650, 0, 0, "Fallrock"],
+				[163800, 6, 1125, ""],
+				[163800, 1, 0, ""],
+				[163800, 3, 0, "Fallrock"],
+				[163950, 3, 0, ""],
+				[164100, 0, 0, ""],
+				[164250, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[164400, 1, 0, ""],
+				[164400, 0, 0, "Fallrock"],
+				[164550, 3, 0, ""],
+				[164700, 0, 225, ""],
+				[165000, 5, 1125, ""],
+				[165000, 2, 0, ""],
+				[165150, 0, 0, ""],
+				[165300, 0, 0, ""],
+				[165450, 3, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[165600, 1, 0, ""],
+				[165600, 2, 0, "Fallrock"],
+				[165750, 0, 0, ""],
+				[165750, 2, 0, "Fallrock"],
+				[165900, 1, 225, ""],
+				[165900, 2, 0, "Fallrock"],
+				[166200, 7, 1125, ""],
+				[166200, 0, 0, ""],
+				[166200, 1, 0, "Fallrock"],
+				[166350, 2, 0, ""],
+				[166350, 3, 0, "Fallrock"],
+				[166500, 0, 0, ""],
+				[166500, 3, 0, "Fallrock"],
+				[166650, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [
+				[166800, 2, 0, ""],
+				[166950, 1, 0, ""],
+				[166950, 3, 0, "Fallrock"],
+				[166950, 0, 0, "Fallrock"],
+				[167100, 1, 0, ""],
+				[167100, 0, 0, "Fallrock"],
+				[167250, 0, 0, ""],
+				[167400, 1, 225, ""],
+				[167400, 4, 225, ""],
+				[167550, 2, 0, "Fallrock"],
+				[167662.5, 2, 0, "Fallrock"],
+				[167737.5, 2, 0, "Fallrock"],
+				[167737.5, 1, 0, "Fallrock"],
+				[167737.5, 0, 0, "Fallrock"],
+				[167737.5, 3, 0, "Fallrock"],
+				[167775, 3, 0, "Fallrock"],
+				[167812.5, 1, 0, "Fallrock"],
+				[167887.5, 2, 0, "Fallrock"],
+				[167887.5, 3, 0, "Fallrock"],
+				[167887.5, 1, 0, "Fallrock"]
+			],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": false
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"changeBPM": false,
+			"bpm": 200,
+			"mustHitSection": true
+		},
+		{
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"sectionBeats": 4,
+			"gfSection": false,
+			"altAnim": false,
+			"bpm": 200,
+			"changeBPM": false,
+			"mustHitSection": true
+		}
+	],
+	"player2": "doeyc",
+	"player3": null,
+	"disableNoteRGB": false,
+	"gameOverEnd": "gvplushend",
+	"song": "untold",
+	"validScore": true,
+	"arrowSkin": null,
+	"speed": 3.3,
+	"format": "psych_v1_convert",
+	"gfVersion": "gf",
+	"events": [
+		[
+			0,
+			[
+				["Add Camera Zoom", "0.1", "0.1"]
+			]
+		],
+		[
+			1425,
+			[
+				["Add Camera Zoom", "0.2", "0.12"]
+			]
+		],
+		[
+			2062.5,
+			[
+				["Lyric - Set Color", "00ffff", ""]
+			]
+		],
+		[
+			2325,
+			[
+				["flash", "", ""]
+			]
+		],
+		[
+			2400,
+			[
+				["", "", ""]
+			]
+		],
+		[
+			2775,
+			[
+				["Play Animation", "singLEFT", ""]
+			]
+		],
+		[
+			2925,
+			[
+				["Lyric - Set Text", "i was", ""]
+			]
+		],
+		[
+			3750,
+			[
+				["Lyric - Set Text", "only to", ""]
+			]
+		],
+		[
+			4950,
+			[
+				["Lyric - Set Text", "hurt thing", ""]
+			]
+		],
+		[
+			7200,
+			[
+				["Lyric - Set Text", "my fault", ""]
+			]
+		],
+		[
+			8812.5,
+			[
+				["Lyric - Set Color", "ff0000", ""]
+			]
+		],
+		[
+			8850,
+			[
+				["Lyric - Set Text", "my fault", ""]
+			]
+		],
+		[
+			10125,
+			[
+				["Lyric - Set Text", " ", ""]
+			]
+		],
+		[
+			10200,
+			[
+				["Lyric - Set Color", "fffff", ""]
+			]
+		],
+		[
+			11925,
+			[
+				["flash", "", ""]
+			]
+		],
+		[
+			11962.5,
+			[
+				["Change Character", "dad", "doeyp1"]
+			]
+		],
+		[
+			13200,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			13800,
+			[
+				["scz", "0.65", ""]
+			]
+		],
+		[
+			14400,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			15600,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			16350,
+			[
+				["scz", "0.65", ""]
+			]
+		],
+		[
+			16800,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			18000,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			18600,
+			[
+				["scz", "0.65", ""]
+			]
+		],
+		[
+			19200,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			20400,
+			[
+				["scz", "0.6", ""]
+			]
+		],
+		[
+			21150,
+			[
+				["scz", "0.87", ""]
+			]
+		],
+		[
+			21600,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			22762.5,
+			[
+				["camf", "10", ""]
+			]
+		],
+		[
+			22800,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			23175,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			23400,
+			[
+				["scz", "0.8", ""]
+			]
+		],
+		[
+			23962.5,
+			[
+				["camf", "10", ""]
+			]
+		],
+		[
+			24000,
+			[
+				["scz", "0.68", ""]
+			]
+		],
+		[
+			24637.5,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			25162.5,
+			[
+				["camf", "10", ""]
+			]
+		],
+		[
+			25200,
+			[
+				["scz", "0.71", ""]
+			]
+		],
+		[
+			26287.5,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			26325,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			26400,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			27562.5,
+			[
+				["camf", "10", ""]
+			]
+		],
+		[
+			27600,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			27975,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			28200,
+			[
+				["scz", "0.8", ""]
+			]
+		],
+		[
+			28762.5,
+			[
+				["camf", "10", ""]
+			]
+		],
+		[
+			28800,
+			[
+				["scz", "0.68", ""]
+			]
+		],
+		[
+			29437.5,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			29962.5,
+			[
+				["camf", "10", ""]
+			]
+		],
+		[
+			30000,
+			[
+				["scz", "0.71", ""]
+			]
+		],
+		[
+			31087.5,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			31125,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			31200,
+			[
+				["Add Camera Zoom", "1", ""]
+			]
+		],
+		[
+			31350,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			31350,
+			[
+				["Play Animation", "attack", "dad "]
+			]
+		],
+		[
+			31425,
+			[
+				["BlackScreen", "show", ""]
+			]
+		],
+		[
+			32250,
+			[
+				["camf", "5", ""]
+			]
+		],
+		[
+			32250,
+			[
+				["BlackScreen", "hide", ""]
+			]
+		],
+		[
+			32325,
+			[
+				["ticktack", "tickon", "0.15,0.10"]
+			]
+		],
+		[
+			32400,
+			[
+				["flash", "", ""]
+			]
+		],
+		[
+			34725,
+			[
+				["camf", "20", ""]
+			]
+		],
+		[
+			35400,
+			[
+				["camf", "5", ""]
+			]
+		],
+		[
+			35962.5,
+			[
+				["camf", "20", ""]
+			]
+		],
+		[
+			36075,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36075,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			36375,
+			[
+				["camf", "5", ""]
+			]
+		],
+		[
+			39525,
+			[
+				["camf", "20", ""]
+			]
+		],
+		[
+			40200,
+			[
+				["camf", "5", ""]
+			]
+		],
+		[
+			40762.5,
+			[
+				["camf", "20", ""]
+			]
+		],
+		[
+			41000,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			41000,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			41100,
+			[
+				["camf", "5", ""]
+			]
+		],
+		[
+			41962.5,
+			[
+				["camf", "15", ""]
+			]
+		],
+		[
+			47025,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			47025,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			50600,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			50600,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			51487.5,
+			[
+				["ticktack", "tickof", ""]
+			]
+		],
+		[
+			51525,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			51600,
+			[
+				["Add Camera Zoom", "1", ""]
+			]
+		],
+		[
+			51750,
+			[
+				["Add Camera Zoom", "1", ""]
+			]
+		],
+		[
+			51900,
+			[
+				["Add Camera Zoom", "1", ""]
+			]
+		],
+		[
+			62400,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			63075,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			64200,
+			[
+				["scz", "0.65", ""]
+			]
+		],
+		[
+			64837.5,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			65400,
+			[
+				["scz", "0.85", ""]
+			]
+		],
+		[
+			65625,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			65625,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			66000,
+			[
+				["scz", "0.75", ""]
+			]
+		],
+		[
+			71362.5,
+			[
+				["ticktack", "tickon", "0.50,0.20"]
+			]
+		],
+		[
+			71437.5,
+			[
+				["Change Character", "dad", "doeya"]
+			]
+		],
+		[
+			71475,
+			[
+				["flash", "", ""]
+			]
+		],
+		[
+			71550,
+			[
+				["Play Animation", "singLEFT", ""]
+			]
+		],
+		[
+			71812.5,
+			[
+				["Lyric - Set Color", "00ffff", ""]
+			]
+		],
+		[
+			71925,
+			[
+				["Lyric - Set Text", "its was you", ""]
+			]
+		],
+		[
+			72600,
+			[
+				["Lyric - Set Color", "ff0000", ""]
+			]
+		],
+		[
+			73387.5,
+			[
+				["Lyric - Set Color", "00ffff", ""]
+			]
+		],
+		[
+			73425,
+			[
+				["Lyric - Set Text", "who ruined anything", ""]
+			]
+		],
+		[
+			75787.5,
+			[
+				["Lyric - Set Text", " ", ""]
+			]
+		],
+		[
+			77025,
+			[
+				["Lyric - Set Text", "no", ""]
+			]
+		],
+		[
+			78000,
+			[
+				["Lyric - Set Text", "no that not true", ""]
+			]
+		],
+		[
+			79875,
+			[
+				["Lyric - Set Text", "they jumpstarted", ""]
+			]
+		],
+		[
+			80700,
+			[
+				["Lyric - Set Text", "the generator", ""]
+			]
+		],
+		[
+			82087.5,
+			[
+				["Lyric - Set Color", "ff0000", ""]
+			]
+		],
+		[
+			82125,
+			[
+				["Lyric - Set Text", "they", ""]
+			]
+		],
+		[
+			82912.5,
+			[
+				["Lyric - Set Text", "Destroyed everything", ""]
+			]
+		],
+		[
+			82950,
+			[
+				["Lyric - Set Color", "00ffff", ""]
+			]
+		],
+		[
+			86400,
+			[
+				["Lyric - Set Text", "i kill", ""]
+			]
+		],
+		[
+			87262.5,
+			[
+				["Lyric - Set Color", "ff0000", ""]
+			]
+		],
+		[
+			87300,
+			[
+				["Lyric - Set Text", "you!", ""]
+			]
+		],
+		[
+			88237.5,
+			[
+				["BlackScreen", "show", ""]
+			]
+		],
+		[
+			88650,
+			[
+				["Lyric - Set Text", " ", ""]
+			]
+		],
+		[
+			88875,
+			[
+				["ticktack", "tickof", "0.50,0.20"]
+			]
+		],
+		[
+			90300,
+			[
+				["flash", "", ""]
+			]
+		],
+		[
+			90375,
+			[
+				["scz", "0.4", ""]
+			]
+		],
+		[
+			90487.5,
+			[
+				["ticktack", "tickon", "0.15,0.10"]
+			]
+		],
+		[
+			90562.5,
+			[
+				["Change Character", "dad", "doeyp2"]
+			]
+		],
+		[
+			90637.5,
+			[
+				["BlackScreen", "hide", ""]
+			]
+		],
+		[
+			94500,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			94500,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			100200,
+			[
+				["camf", "25", ""]
+			]
+		],
+		[
+			107175,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			107212.5,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			109800,
+			[
+				["camf", "1", ""]
+			]
+		],
+		[
+			113400,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			113400,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			127387.5,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			127387.5,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			128250,
+			[
+				["camf", "100", ""]
+			]
+		],
+		[
+			128362.5,
+			[
+				["bgcolor", "dad,FF0000,show", "0"]
+			]
+		],
+		[
+			128550,
+			[
+				["bgcolor", "dad,FF0000,hide", "1"]
+			]
+		],
+		[
+			135975,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			135975,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			142237.5,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			142237.5,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			148575,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			148575,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			152925,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			152925,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			161400,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			161400,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			166950,
+			[
+				["ticktack", "tickof", ""]
+			]
+		],
+		[
+			167400,
+			[
+				["flash", "", ""]
+			]
+		],
+		[
+			168000,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			168000,
+			[
+				["Space Dodge", "attack", "1"]
+			]
+		],
+		[
+			174600,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			175050,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			175500,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			175650,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			175800,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			176250,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			176700,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			176850,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			177000,
+			[
+				["Add Camera Zoom", "0.25", ""]
+			]
+		],
+		[
+			186637.5,
+			[
+				["flash", "show", ""]
+			]
+		],
+		[
+			186675,
+			[
+				["BlackScreen", "show", ""]
+			]
+		]
+	],
+	"gameOverLoop": "gvplush",
+	"gameOverChar": "bfdoey-dead",
+	"needsVoices": true,
+	"stage": "doey",
+	"bpm": 200
+}

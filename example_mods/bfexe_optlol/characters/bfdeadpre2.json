@@ -1,0 +1,58 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				590,
+				180
+			],
+			"anim": "firstDeath",
+			"fps": 12,
+			"name": "A",
+			"indices": []
+		},
+		{
+			"offsets": [
+				590,
+				180
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "deathLoop",
+			"indices": [],
+			"name": "B"
+		},
+		{
+			"offsets": [
+				590,
+				180
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "deathConfirm",
+			"indices": [],
+			"name": "C"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Bfgvpre",
+	"position": [
+		580.11,
+		459.93
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		-929.89,
+		-79.93
+	],
+	"sing_duration": 4,
+	"scale": 2.399966,
+	"_editor_isPlayer": true
+}

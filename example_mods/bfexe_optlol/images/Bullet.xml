@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Bullet.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Bulet0000" x="392" y="739" width="596" height="89" frameX="2" frameY="-290" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0001" x="392" y="828" width="471" height="112" frameX="-335" frameY="-281" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0002" x="0" y="739" width="392" height="206" frameX="-517" frameY="-276" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0003" x="0" y="330" width="346" height="409" frameX="-701" frameY="-265" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0004" x="1068" y="0" width="282" height="368" frameX="-753" frameY="-346" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0005" x="512" y="0" width="556" height="295" frameX="-721" frameY="-410" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0006" x="0" y="0" width="512" height="330" frameX="-743" frameY="-384" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0007" x="0" y="0" width="512" height="330" frameX="-743" frameY="-384" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0008" x="0" y="0" width="512" height="330" frameX="-743" frameY="-384" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0009" x="0" y="0" width="512" height="330" frameX="-743" frameY="-384" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0010" x="346" y="330" width="572" height="222" frameX="-710" frameY="-438" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0011" x="346" y="552" width="585" height="118" frameX="-697" frameY="-490" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Bulet0012" x="1068" y="368" width="4" height="4" frameX="0" frameY="0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="N0000" x="1068" y="368" width="4" height="4" frameX="0" frameY="0" frameWidth="1280" frameHeight="720"/>
+</TextureAtlas>

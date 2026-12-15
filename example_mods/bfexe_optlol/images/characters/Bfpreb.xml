@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bfpreb.png">
+	
+	
+	<SubTexture name="Idle0000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="Idle0001" x="0" y="0" width="241" height="129" frameX="-181.5" frameY="-184.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="Idle0002" x="0" y="260.5" width="221.5" height="135.5" frameX="-191" frameY="-181.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="Idle0003" x="481.5" y="0" width="128.5" height="146.5" frameX="-238.5" frameY="-207" frameWidth="640" frameHeight="360" />
+	<SubTexture name="Idle0004" x="481.5" y="146.5" width="117.5" height="143" frameX="-249" frameY="-215" frameWidth="640" frameHeight="360" />
+	<SubTexture name="Idle0005" x="221.5" y="260.5" width="234.5" height="127" frameX="-195" frameY="-192.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000070000" x="233" y="129" width="232" height="130.5" frameX="-193" frameY="-180.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000080000" x="0" y="129" width="233" height="131.5" frameX="-193" frameY="-180.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000090000" x="481.5" y="0" width="128.5" height="146.5" frameX="-238.5" frameY="-207" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000100000" x="481.5" y="146.5" width="117.5" height="143" frameX="-249" frameY="-215" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000110000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000120000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000130000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000140000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000150000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000160000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000170000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+	<SubTexture name="frame_000180000" x="241" y="0" width="240.5" height="127.5" frameX="-187" frameY="-194.5" frameWidth="640" frameHeight="360" />
+</TextureAtlas>
